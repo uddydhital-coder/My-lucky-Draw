@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My lucky Draw</title>
+</head>
+<body>
+    
+    <style>
+        body {
+         font-family:Arial, Helvetica, sans-serif ;
+         background-color: aliceblue;
+         text-align: center;
+         padding: 30px;
+
+        }
+        h1 {
+            color: navy;
+        }
+        input {
+          padding: 8px; 
+          margin: 5px; 
+          border: 2px solid navy;
+          border: 6px;
+          width: 220px;
+        }
+        button {
+            background: navy;
+            color: white;
+            padding: 10px 25px;
+            border: none;
+             border-radius: 20px;
+        }
+        #timer {
+            color: grey;
+        }
+
+    </style>
+</body>
+</html>
+<body>
+    <h1>lucky draw</h1>
+    <p>enter your name and guess a number to win!</p>
+    <input type="text" id="name" placeholder="Your name" required> <br>
+    <p id="msg-name"></p>
+    <input type="number" id="number" placeholder="Guess a number"(Guess a number 1 to 5) min="1" max="5" required> <br>
+    <button onclick="checkform()">Try my luck! </button>
+    <script>
+        var seconds = 0;
+        setInterval(function(){
+            seconds = seconds + 1;
+            document.getElementById("timer").textContext= "You have been here for" + seconds + "seconds!"},1000);
+            function checkForm() {
+                var name=document.getElementById("name").value;
+                var guess=document.getElementById("guess").value;
+                var ok= true;
+                if (name==""){
+                    document.getElementById("msg-name").textContent = "Please enter your name"
+                      document.getElementById("msg-name").style.color="red"
+                }
+                else {
+                     document.getElementById("msg-name").textContent = "Great name"
+                      document.getElementById("msg-name").style.color="Green"
+                }
+                if 
+            }
+    </script>
+</body>
